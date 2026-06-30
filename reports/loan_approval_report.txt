@@ -1,0 +1,12 @@
+LOAN APPROVAL PREDICTION REPORT
+
+Dataset Size: 5000
+
+MODEL ACCURACY
+
+Logistic Regression : 0.913
+Decision Tree : 0.994
+Random Forest : 0.995
+XGBoost : 0.996
+
+Best Model : XGBoost
